@@ -1,4 +1,4 @@
-Possible [organic-angel](https://github.com/outbounder/organic-angel) abilities / commands:
+Possible [organic-angel](https://github.com/outbounder/organic-angel) scripts / commands:
 
 - start (the default, done)
 - gets-ok? (done)
